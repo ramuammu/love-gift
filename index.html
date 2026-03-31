@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Happy Birthday My Love 💙</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="floating-hearts"></div>
+    <div class="cursor-glow"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- PAGE 1 -->
+    <section id="page1" class="page active">
+        <div class="card glass">
+            <h1 class="main-title">💙 Happy Birthday My Love 💙</h1>
+            <p class="subtitle">First... answer these cute questions 😚</p>
+
+            <div class="progress-indicator">
+                <div class="progress-step" id="progress1">1</div>
+                <div class="progress-line" id="line1"></div>
+                <div class="progress-step" id="progress2">2</div>
+                <div class="progress-line" id="line2"></div>
+                <div class="progress-step" id="progress3">3</div>
+            </div>
+
+            <div id="step1" class="question-step active-step">
+                <div class="question-box">
+                    <label>💙 1. Unaku enna evlo pudikum nu theriyuma? 😍</label>
+                    <input type="text" id="q1" placeholder="Type your answer..." autocomplete="off" />
+                </div>
+                <button class="next-btn" onclick="submitAnswer(1)">Submit Q1 💌</button>
+            </div>
+
+            <div id="step2" class="question-step">
+                <div class="question-box">
+                    <label>💍 2. Namma epo marriage pandrathu? 💍</label>
+                    <input type="text" id="q2" placeholder="Type your answer..." autocomplete="off" />
+                </div>
+                <button class="next-btn" onclick="submitAnswer(2)">Submit Q2 💌</button>
+            </div>
+
+            <div id="step3" class="question-step">
+                <div class="question-box">
+                    <label>🎁 3. Inniki un bday so unaku enna venum? 🎁</label>
+                    <input type="text" id="q3" placeholder="Type your answer..." autocomplete="off" />
+                </div>
+                <button class="next-btn" onclick="submitAnswer(3)">Submit Q3 💌</button>
+            </div>
+
+            <p id="approvalStatus" class="typing-status">✨ Start with Question 1 💙 ✨</p>
+        </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section id="page2" class="page">
+        <div class="card glass love-page">
+            <h2 class="main-title">💙 Type Love To Unite Hearts 🖤</h2>
+            <p class="subtitle">Type "loveeeeee..." continuously 💌</p>
+
+            <div class="love-stage" id="loveStage">
+                <div class="bg-name" id="bgName">ARAN</div>
+                <div class="sparkles" id="sparkles"></div>
+                <div class="glow-effect" id="glowEffect"></div>
+
+                <div class="image-heart left-heart" id="leftHeart">
+                    <img src="heart2.png" alt="Left Heart" class="heart-img" />
+                </div>
+
+                <div class="image-heart right-heart" id="rightHeart">
+                    <img src="finalheart.png" alt="Right Heart" class="heart-img" />
+                </div>
+
+                <div class="trail" id="trail"></div>
+                <div class="crash-effect" id="crashEffect">💥✨💖✨💥</div>
+
+                <div class="merged-heart" id="mergedHeart">
+                    <img src="heart1.png" alt="Merged Heart" class="merged-img" />
+                </div>
+            </div>
+
+            <div class="love-input-container">
+                <div class="love-box">
+                    <label>💖 Type here 😚 💖</label>
+                    <input type="text" id="loveInput" placeholder="Type: loveeeeeeeeeeeee..." autocomplete="off" />
+                    <p class="typing-status" id="typingStatus">
+                        ✨ Keep typing "loveeeee..." until both hearts crash 💙🖤 ✨
+                    </p>
+                    <div class="love-counter" id="loveCounter">
+                        <div class="progress-bar-container">
+                            <div class="progress-bar-fill" id="progressBarFill"></div>
+                        </div>
+                        <span id="progressPercent">0%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section id="page3" class="page final-page">
+        <div class="balloons">
+            <span class="balloon b1"></span>
+            <span class="balloon b2"></span>
+            <span class="balloon b3"></span>
+            <span class="balloon b4"></span>
+            <span class="balloon b5"></span>
+            <span class="balloon b6"></span>
+            <span class="balloon b7"></span>
+            <span class="balloon b8"></span>
+        </div>
+
+        <div class="final-content glass">
+            <h1 class="final-title">🎉 Happy Birthday My Princess 🎉</h1>
+            <p class="final-text">
+                💙 Nee en life la vandhadhum ellame colorful aaiduchu 💙<br /> 😊 Un smile, un voice, un love... ellame enaku romba special 🥹<br /><br /> 🎂 Inniki un birthday... so unaku oru small surprise from my heart 💝<br /> 💖 I love you so much
+                da chellam 💙🖤
+            </p>
+
+            <p class="typing-status">💡 Click any image → flip → hidden romantic message 💌</p>
+
+            <div class="gallery">
+                <div class="photo-flip-card" onclick="flipCard(this)">
+                    <div class="photo-flip-inner">
+                        <div class="photo-front">
+                            <img src="pic1.jpg" alt="Memory 1" class="memory-img" />
+                        </div>
+                        <div class="photo-back">
+                            <h3>💙 First Memory</h3>
+                            <p>Un kooda irundha first moments enaku romba special 😚</p>
+                            <div class="heart-icon">💙</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-flip-card" onclick="flipCard(this)">
+                    <div class="photo-flip-inner">
+                        <div class="photo-front">
+                            <img src="pic2.jpg" alt="Memory 2" class="memory-img" />
+                        </div>
+                        <div class="photo-back">
+                            <h3>💖 My Smile</h3>
+                            <p>Un smile paatha odane enaku full peace ah feel aagum 🥹</p>
+                            <div class="heart-icon">💖</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-flip-card" onclick="flipCard(this)">
+                    <div class="photo-flip-inner">
+                        <div class="photo-front">
+                            <img src="pic3.jpg" alt="Memory 3" class="memory-img" />
+                        </div>
+                        <div class="photo-back">
+                            <h3>💌 Forever</h3>
+                            <p>Na un kooda dhaan irukanum... ippo, nalaiku, eppovume 💍💙</p>
+                            <div class="heart-icon">💕</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="love-btn" onclick="showLovePopup()">Tap Here My Love 💖</button>
+        </div>
+    </section>
+
+    <!-- POPUP -->
+    <div id="lovePopup" class="popup">
+        <div class="popup-box">
+            <h2>💌 Special Note 💌</h2>
+            <p>
+                🌟 Nee enaku gift illa... nee than en biggest blessing 💙<br /> 🎂 Happy Birthday to the most beautiful girl in my world 🌍💖<br /> 💫 I'll love you forever and always 💫
+            </p>
+            <button onclick="closeLovePopup()">Close 💕</button>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="bgm.mp3" type="audio/mpeg" />
+    </audio>
+
+    <audio id="crashSound" preload="auto">
+        <source src="crash.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
